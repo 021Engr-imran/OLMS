@@ -1,4 +1,4 @@
-"""OLMS Release 2: Staff & Member portals, Borrowing, Returns, Fines."""
+"""OLMS Release 4: Staff & Member portals, Borrowing, Returns, Fines."""
 
 from pathlib import Path
 from functools import wraps
